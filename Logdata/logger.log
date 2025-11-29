@@ -1,0 +1,19 @@
+2025-11-01 12:43:05.523 [main] FATAL   com.log4j2.Demo This is a fatal Message
+2025-11-01 12:43:05.526 [main] ERROR   com.log4j2.Demo This is an Error Message
+2025-11-01 12:43:05.526 [main] WARN    com.log4j2.Demo This is a Warning Message
+2025-11-01 12:45:29.314 [main] FATAL   com.log4j2.Demo This is a fatal Message
+2025-11-01 12:45:29.317 [main] ERROR   com.log4j2.Demo This is an Error Message
+2025-11-01 12:45:29.317 [main] WARN    com.log4j2.Demo This is a Warning Message
+2025-11-01 13:38:47.155 [main] INFO    com.log4j2.TurboViPlay Chrome browser has been launch
+2025-11-01 13:38:50.830 [main] INFO    com.log4j2.TurboViPlay global wait for 3 sec till every element is loaded
+2025-11-01 13:38:53.506 [main] INFO    com.log4j2.TurboViPlay User has been redirected to turboViplay site
+2025-11-01 13:38:59.792 [main] INFO    com.log4j2.TurboViPlay Login successfull
+2025-11-01 13:38:59.792 [main] INFO    com.log4j2.TurboViPlay Click on profile button
+2025-11-01 13:39:00.689 [main] INFO    com.log4j2.TurboViPlay Click on logout button
+2025-11-01 13:39:01.072 [main] INFO    com.log4j2.TurboViPlay User has been redirected to turboViplay site
+2025-11-01 13:39:05.221 [main] ERROR   com.log4j2.TurboViPlay User login failed
+2025-11-01 13:39:05.740 [main] INFO    com.log4j2.TurboViPlay User has been redirected to turboViplay site
+2025-11-01 13:39:09.338 [main] ERROR   com.log4j2.TurboViPlay User login failed
+2025-11-01 13:39:09.783 [main] INFO    com.log4j2.TurboViPlay User has been redirected to turboViplay site
+2025-11-01 13:39:13.914 [main] ERROR   com.log4j2.TurboViPlay User login failed
+2025-11-01 13:39:14.128 [main] INFO    com.log4j2.TurboViPlay Browser has been closed by the user
